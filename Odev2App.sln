@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Odev2App", "Odev2App\Odev2App.csproj", "{59A78C2F-F165-4FF2-9DD9-0C7010F86DDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59A78C2F-F165-4FF2-9DD9-0C7010F86DDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59A78C2F-F165-4FF2-9DD9-0C7010F86DDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59A78C2F-F165-4FF2-9DD9-0C7010F86DDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59A78C2F-F165-4FF2-9DD9-0C7010F86DDC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {041BA5A1-DC18-4CDC-9000-10F9F707E196}
+	EndGlobalSection
+EndGlobal

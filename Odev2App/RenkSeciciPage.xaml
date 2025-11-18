@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2App.RenkSeciciPage"
+             Title="Renk Seçici">
+
+    <Grid RowDefinitions="Auto, *">
+
+        <VerticalStackLayout Grid.Row="0" Padding="20" Spacing="10">
+            <Label Text="Renk Seçici" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center" />
+
+            <Label x:Name="LabelRed" Text="Kırmızı: 0" />
+            <Slider x:Name="SliderRed" Minimum="0" Maximum="255" ValueChanged="OnColorChanged" />
+
+            <Label x:Name="LabelGreen" Text="Yeşil: 0" />
+            <Slider x:Name="SliderGreen" Minimum="0" Maximum="255" ValueChanged="OnColorChanged" />
+
+            <Label x:Name="LabelBlue" Text="Mavi: 0" />
+            <Slider x:Name="SliderBlue" Minimum="0" Maximum="255" ValueChanged="OnColorChanged" />
+
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="FillAndExpand">
+                <Button x:Name="BtnKopyala"
+                        Text="Rengi Kopyala"
+                        Clicked="BtnKopyala_Clicked"
+                        HorizontalOptions="FillAndExpand" />
+
+                <Button x:Name="BtnRastgele"
+                        Text="Rastgele Renk"
+                        Clicked="BtnRastgele_Clicked"
+                        HorizontalOptions="FillAndExpand" />
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+
+        <Grid x:Name="ColorDisplayGrid" Grid.Row="1" Padding="20">
+            <Label x:Name="LabelHexColor"
+                   Text="#000000"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center" />
+        </Grid>
+
+    </Grid>
+</ContentPage>

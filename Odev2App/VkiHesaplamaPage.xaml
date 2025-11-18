@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2App.VkiHesaplamaPage"
+             Title="Vücut Kitle İndeksi (VKİ)">
+    <Border Background="White" Stroke="Red" StrokeThickness="10" >
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20">
+
+            <Label Text="VKİ Hesaplayıcı"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Vki = Kilo / (Boy * Boy)"
+                   FontSize="16"
+                   HorizontalOptions="Center"
+                   FontAttributes="Italic" />
+            
+                <Frame CornerRadius="10" BackgroundColor="AntiqueWhite">
+            <Label x:Name="LabelKilo"
+                   Text="Kilonuz (KG): 70"
+                   FontSize="18"
+                   />
+                </Frame>
+            <Slider x:Name="SliderKilo"
+                    Minimum="30"
+                    Maximum="200"
+                    Value="70"
+                    ValueChanged="OnVkiHesapla" />
+
+                <Frame CornerRadius="10" BackgroundColor="AntiqueWhite">    
+            <Label x:Name="LabelBoy"
+                   Text="Boyunuz (CM): 170"
+                   FontSize="18" />
+                </Frame> 
+            
+            <Slider x:Name="SliderBoy"
+                    Minimum="100"
+                    Maximum="250"
+                    Value="170"
+                    ValueChanged="OnVkiHesapla" />
+
+            <Frame Padding="20"
+                   Margin="0,20,0,0"
+                   BorderColor="LightGray"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <Label Text="VKİ Değeriniz:"
+                           FontSize="18"
+                           HorizontalOptions="Center" />
+
+                    <Label x:Name="LabelVkiSonuc"
+                           Text="24.22"
+                           FontSize="32"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center" />
+
+                    <Label x:Name="LabelVkiDurum"
+                           Text="Normal Kilolu"
+                           FontSize="20"
+                           HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+    </Border>
+</ContentPage>

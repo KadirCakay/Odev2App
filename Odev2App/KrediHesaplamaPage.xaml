@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2App.KrediHesaplamaPage"
+             Title="Kredi Hesaplama"
+             BackgroundColor="#F0F2F5">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="18">
+
+            <Frame Padding="10" CornerRadius="8" HasShadow="True">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Kredi Türü:" FontSize="14" TextColor="#333" />
+                    <Picker x:Name="PickerKrediTuru" Title="Kredi türünü seçin">
+                        <Picker.ItemsSource>
+                            <x:Array Type="{x:Type x:String}">
+                                <x:String>İhtiyaç Kredisi</x:String>
+                                <x:String>Taşıt Kredisi</x:String>
+                                <x:String>Konut Kredisi</x:String>
+                            </x:Array>
+                        </Picker.ItemsSource>
+                    </Picker>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Padding="10" CornerRadius="8" HasShadow="True">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Kredi Tutarı (TL):" FontSize="14" TextColor="#333" />
+                    <Entry x:Name="EntryTutar" Placeholder="50000" Keyboard="Numeric" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Padding="10" CornerRadius="8" HasShadow="True">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Aylık Faiz Oranı (%):" FontSize="14" TextColor="#333" />
+                    <Entry x:Name="EntryFaizOrani" Placeholder="1.39" Keyboard="Numeric" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Padding="15" CornerRadius="8" HasShadow="True">
+                <VerticalStackLayout Spacing="10">
+                    <HorizontalStackLayout >
+                        <Label Text="Vade (Ay):" FontSize="16" FontAttributes="Bold" />
+                        <Label x:Name="LabelVade"
+                               Text="{Binding Source={x:Reference SliderVade}, Path=Value, StringFormat='{0:F0}'}"
+                               FontSize="16" FontAttributes="Bold" TextColor="#005A9C" />
+                    </HorizontalStackLayout>
+
+                    <Slider x:Name="SliderVade"
+                            Minimum="1" Maximum="120" Value="12"
+                            ValueChanged="SliderVade_ValueChanged" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button x:Name="BtnHesapla"
+                    Text="Hesapla"
+                    Clicked="BtnHesapla_Clicked"
+                    HorizontalOptions="Fill"
+                    BackgroundColor="#007BFF" TextColor="White"
+                    CornerRadius="25"
+                    HeightRequest="50"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    Margin="0,10,0,0" />
+
+            <Frame Padding="20" BorderColor="#007BFF" BackgroundColor="White" CornerRadius="10" HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="Hesaplama Sonuçları" FontSize="18" FontAttributes="Bold" HorizontalOptions="Center" />
+                    <Label x:Name="LabelAylikTaksit" Text="Aylık Taksit: -" FontSize="16" />
+                    <Label x:Name="LabelToplamOdeme" Text="Toplam Ödeme: -" FontSize="16" />
+                    <Label x:Name="LabelToplamFaiz" Text="Toplam Faiz: -" FontSize="16" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

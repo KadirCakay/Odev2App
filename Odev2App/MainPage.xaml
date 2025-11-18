@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2App.MainPage"
+             Title="Ana Sayfa"
+             BackgroundColor="#F0F2F5">
+    <VerticalStackLayout
+        Padding="30"
+        Spacing="20"
+        VerticalOptions="Center"
+        HorizontalOptions="FillAndExpand">
+
+        <Border
+            HeightRequest="200"
+            WidthRequest="200"
+            StrokeShape="RoundRectangle 100"
+            HorizontalOptions="Center"
+            StrokeThickness="0">
+
+            <Image
+                Source="profil.jpg"
+                Aspect="AspectFill"
+                HeightRequest="200"
+                WidthRequest="200"
+                SemanticProperties.Description="Öğrencinin profil resmi" />
+        </Border>
+
+        <Frame
+            Padding="25"
+            CornerRadius="10"
+            HasShadow="True"
+            HorizontalOptions="FillAndExpand">
+
+            <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Label 
+                    Text="Kadir Kerim Çakay"
+                    FontSize="26"
+                    FontAttributes="Bold"
+                    HorizontalOptions="Center" />
+
+                <Label 
+                    Text="Bartın Üniversitesi Bilgisayar Mühendisliği"
+                    FontSize="13"
+                    HorizontalOptions="Center"
+                    TextColor="#555" />
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+</ContentPage>
